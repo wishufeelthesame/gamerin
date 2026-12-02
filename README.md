@@ -235,7 +235,7 @@ REST API는 `/api/v1/...` 아래 엔드포인트 160여 개로 구성했습니�
 - **커뮤니티 API 연동**: 방경식이 만든 백엔드 API를 화면에 연결했습니다. DM 목록과 상호작용, 이전 메시지 페이지네이션, 북마크 모음집, 리포스트, 해시태그·통합 검색, 알림 목록과 읽음 상태가 여기에 해당합니다.
 - **공용 로직 리팩터링**: 낙관적 좋아요 처리를 공용 훅 `usePostLike`로 추출했습니다. 커서 기반 게시글 목록 상태와 인증 오류 처리도 한곳으로 모아 화면별 중복 코드를 줄였습니다.
 
-### 서장호 · 풀스택, 인프라 ([@wishufeeldasame](https://github.com/wishufeeldasame))
+### 서장호 · 풀스택, 인프라 ([@wishufeelthesame](https://github.com/wishufeelthesame))
 
 기획·테스트 담당으로 시작했지만, 개발을 진행하면서 프론트엔드, 백엔드, 인프라 전반을 맡았습니다. 저장소 3개의 커밋 711개 중 434개, 병합된 PR 268개 중 176개를 작성했고, Docker 저장소는 처음부터 직접 구축했습니다.
 
@@ -270,9 +270,9 @@ REST API는 `/api/v1/...` 아래 엔드포인트 160여 개로 구성했습니�
 
 | 저장소 | 내용 |
 | --- | --- |
-| [gamerin_frontend](https://github.com/wishufeeldasame/gamerin_frontend) | 웹 클라이언트 |
-| [gamerin_backend](https://github.com/wishufeeldasame/gamerin_backend) | API 서버 |
-| [gamerin_docker](https://github.com/wishufeeldasame/gamerin_docker) | 배포·프록시 구성 |
+| [gamerin_frontend](https://github.com/wishufeelthesame/gamerin_frontend) | 웹 클라이언트 |
+| [gamerin_backend](https://github.com/wishufeelthesame/gamerin_backend) | API 서버 |
+| [gamerin_docker](https://github.com/wishufeelthesame/gamerin_docker) | 배포·프록시 구성 |
 
 ## 한계와 향후 과제
 
